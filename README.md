@@ -91,6 +91,18 @@ betclic sports
 
 ---
 
+## Scripts
+
+`scripts/fetch_1x2_odds.py` fetches 1X2 (match result) odds for every football match on a given day and exports them to CSV and JSON:
+
+```bash
+python scripts/fetch_1x2_odds.py                          # today's matches
+python scripts/fetch_1x2_odds.py --date 2026-08-30         # specific date
+python scripts/fetch_1x2_odds.py --sport football --output out/odds --sleep 0.5
+```
+
+---
+
 ## Supported sports
 
 | Key | Sport |
